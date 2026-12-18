@@ -1,0 +1,9 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/mllhild/Starsector_Mod_-_Move_Factions_To_Core/main/X_is_a_Core_World/xcw.version",
+  "modName": "X is a Core World",
+  "modVersion": {
+    "major": 1,
+    "minor": 1,
+    "patch": 0
+  }
+}
