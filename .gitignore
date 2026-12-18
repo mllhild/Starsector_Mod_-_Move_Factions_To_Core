@@ -1,0 +1,10 @@
+# IntelliJ / build output
+out/
+.idea/workspace.xml
+.idea/shelf/
+*.class
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
