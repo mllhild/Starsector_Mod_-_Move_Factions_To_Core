@@ -1,4 +1,4 @@
-# X is a Core World (Starsector mod)
+# Move_Factions_To_Core
 
 A Starsector mod that moves inhabited star systems (including those added by faction mods) into or near the core worlds
 when a new game starts. See [`X_is_a_Core_World/README.md`](X_is_a_Core_World/README.md) for what the mod does and its settings.
